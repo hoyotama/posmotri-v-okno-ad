@@ -2,9 +2,9 @@
 
 Адаптивная веб-страница для просмотра видеозаписей разных городов и времени суток.
 
-## Репозиторий
+## Ссылка на репозиторий
 
-[GitHub](https://github.com/hoyotama/posmotri-v-okno-ad)
+https://github.com/hoyotama/posmotri-v-okno-ad
 
 ## Возможности
 
